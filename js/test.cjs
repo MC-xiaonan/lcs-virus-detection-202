@@ -136,9 +136,9 @@ function load(file) {
   assert.equal(publicPage.config, null);
   app.session.user = { isAdmin: () => false };
 
-  assert.match(fs.readFileSync('src/admin/index.js', 'utf8'), /app\.registry\.for\('xn-lcs-virus-detection-202'\)\.registerPage\(SettingsPage\)/);
+  assert.match(fs.readFileSync('src/admin/index.js', 'utf8'), /app\.registry\.for\('mc-xiaonan-lcs-virus-detection-202'\)\.registerPage\(SettingsPage\)/);
   const builtAdmin = fs.readFileSync('dist/admin.js', 'utf8');
-  assert.ok(builtAdmin.includes('.registry.for("xn-lcs-virus-detection-202").registerPage('), 'production admin must retain latest app.registry API');
+  assert.ok(builtAdmin.includes('.registry.for("mc-xiaonan-lcs-virus-detection-202").registerPage('), 'production admin must retain latest app.registry API');
   const builtForum = fs.readFileSync('dist/forum.js', 'utf8');
   assert.ok(builtForum.includes('lcs-public-scans'));
   assert.ok(builtForum.includes('public_consent'));

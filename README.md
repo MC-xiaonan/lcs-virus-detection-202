@@ -19,13 +19,13 @@ Flarum **2.0.2** 文件安全检测扩展（首轮实现，安装前请先在测
 
 GitHub 仓库：https://github.com/MC-xiaonan/lcs-virus-detection-202
 
-Composer 包名：`xn/lcs-virus-detection-202`。当前尚未确认 Packagist 收录；登记仓库后可安装 `dev-main`，不建议在完成测试论坛验收前创建稳定版标签。
+Composer 包名：`mc-xiaonan/lcs-virus-detection-202`。当前尚未确认 Packagist 收录；登记仓库后可安装 `dev-main`，不建议在完成测试论坛验收前创建稳定版标签。
 
 无需等候收录的安装方式（在论坛根目录执行）：
 
 ```sh
 composer config repositories.xn-lcs-202 vcs https://github.com/MC-xiaonan/lcs-virus-detection-202
-composer require xn/lcs-virus-detection-202:dev-main
+composer require mc-xiaonan/lcs-virus-detection-202:dev-main
 php flarum migrate
 php flarum cache:clear
 ```
@@ -34,7 +34,7 @@ php flarum cache:clear
 
 ```sh
 composer config repositories.xn-lcs path extensions/lcs-virus-detection
-composer require xn/lcs-virus-detection-202:@dev
+composer require mc-xiaonan/lcs-virus-detection-202:@dev
 php flarum migrate
 php flarum cache:clear
 ```

@@ -1,5 +1,5 @@
 {
-  "name": "xn/lcs-virus-detection-202",
+  "name": "mc-xiaonan/lcs-virus-detection-202",
   "description": "Multi-engine file threat reports for Flarum 2.0, with login-only ephemeral uploads, public reports and isolated 15-day user records.",
   "type": "flarum-extension",
   "license": "MIT",
