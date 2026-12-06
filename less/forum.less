@@ -1,0 +1,50 @@
+.LcsVirusPage, .LcsVirus-admin {
+  color: var(--text-color);
+  .LcsVirus-card {
+    background: var(--body-bg);
+    border: 1px solid var(--control-bg);
+    border-radius: var(--border-radius, 4px);
+    padding: 24px;
+    margin: 24px 0;
+    min-width: 0;
+    h2 { margin-top: 0; font-size: 21px; }
+    h3 { font-size: 17px; }
+    fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+    .FormControl { max-width: 100%; }
+    input[type=file] { height: auto; padding: 12px; }
+    input[type=checkbox] { accent-color: var(--primary-color); margin-right: 7px; }
+    details { margin-top: 16px; }
+    summary { cursor: pointer; color: var(--link-color); padding: 8px 0; font-weight: 600; }
+  }
+  .LcsVirus-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; h2 { margin-bottom: 0; } }
+  .LcsVirus-tabs, .LcsVirus-actions, .LcsVirus-pagination { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 18px 0; }
+  .LcsVirus-consent { display: flex; align-items: flex-start; gap: 8px; margin: 18px 0; line-height: 1.7; font-weight: normal; input { margin-top: 6px; flex-shrink: 0; } }
+  .LcsVirus-publicNotice, .LcsVirus-consent { background: var(--control-bg); border-left: 4px solid var(--primary-color); padding: 14px; border-radius: 4px; }
+  .LcsVirus-public .LcsVirus-table td p { margin: 6px 0; }
+  .LcsVirus-dropzone { border: 1px dashed var(--muted-color); border-radius: 4px; padding: 16px; }
+  .LcsVirus-clearKey { display: block; font-weight: normal; margin-top: 10px; }
+  .LcsVirus-meta, .LcsVirus-empty { color: var(--muted-color); font-size: 13px; }
+  .LcsVirus-empty { padding: 20px 0; }
+  .LcsVirus-error { color: var(--error-color, #c34242); background: var(--control-bg); padding: 12px; border-radius: 4px; overflow-wrap: anywhere; }
+  .LcsVirus-success { color: var(--text-color); background: var(--control-bg); padding: 12px; border-left: 4px solid var(--primary-color); }
+  .LcsVirus-mono { font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+  .LcsVirus-break { overflow-wrap: anywhere; max-width: 320px; }
+  .LcsVirus-tableWrap { overflow-x: auto; margin: 16px 0; }
+  .LcsVirus-table { width: 100%; border-collapse: collapse; font-size: 13px; th { text-align: left; color: var(--muted-color); } th, td { border-bottom: 1px solid var(--control-bg); padding: 12px 10px; vertical-align: top; overflow-wrap: anywhere; } }
+  .LcsVirus-assessment { display: flex; gap: 24px; align-items: center; background: var(--control-bg); border-left: 4px solid var(--muted-color); padding: 20px; margin: 20px 0; border-radius: 4px; p { margin: 6px 0; } }
+  .LcsVirus-score { font-size: 40px; font-weight: 700; white-space: nowrap; small { font-size: 14px; color: var(--muted-color); margin-left: 6px; } }
+  .LcsVirus-level--low { border-color: #35834f; }
+  .LcsVirus-level--suspicious { border-color: #b38118; }
+  .LcsVirus-level--high, .LcsVirus-level--critical { border-color: var(--error-color, #c34242); }
+  .LcsVirus-facts { display: grid; grid-template-columns: minmax(100px, 150px) 1fr; gap: 10px 18px; font-size: 13px; dt { color: var(--muted-color); font-weight: normal; } dd { margin: 0; overflow-wrap: anywhere; min-width: 0; } }
+  .LcsVirus-factRow { display: contents; }
+  .LcsVirus-provider { border-top: 1px solid var(--control-bg); padding: 12px 0; }
+  .LcsVirus-stats { display: flex; flex-wrap: wrap; gap: 8px; > div { background: var(--control-bg); padding: 12px; border-radius: 4px; flex: 1 0 90px; text-align: center; } strong { display: block; font-size: 22px; } span { color: var(--muted-color); font-size: 12px; } }
+  .LcsVirus-settingGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+  @media (max-width: 600px) {
+    .LcsVirus-card { padding: 16px; margin: 16px 0; }
+    .LcsVirus-assessment { align-items: flex-start; flex-direction: column; gap: 10px; }
+    .LcsVirus-settingGrid { grid-template-columns: 1fr; }
+    .LcsVirus-facts { grid-template-columns: 1fr; gap: 5px; dd { margin-bottom: 8px; } }
+  }
+}
